@@ -125,6 +125,8 @@ The project also includes a **separate no-code implementation** built in n8n. It
 
 ![n8n workflow](docs/diagrams/n8n_flow.png)
 
+![n8n workflow](docs/diagrams/n8n_workflow)
+
 It filters a student's query, logs it to Google Sheets, and passes it to a Campus AI Agent that uses the Google Gemini chat model, session memory, a vector store with Gemini embeddings, and a Google Sheets tool. A separate branch loads documents from Google Drive, splits them and stores their embeddings.
 
 ## Tech stack
